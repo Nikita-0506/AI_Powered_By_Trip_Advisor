@@ -1,0 +1,271 @@
+1. Plan a 3-day trip from Mumbai to Goa starting on 2025-01-15 with a low budget.
+
+2. I want a honeymoon trip from Pune to Manali from 2025-02-10 for 7 days.
+
+3. Business travel from Delhi to Bangalore on 2025-03-05 for 2 days.
+
+4. 4 days family trip from Nagpur to Jaipur from 2025-04-20 including forts and local food.
+
+5. Plan a solo adventure from Hyderabad to Kochi on 2025-05-01 for 6 days, medium budget.
+
+6. 5 days cultural visit fr om Chennai to Kolkata starting 2025-06-12 with historical places.
+
+7. 4 days family trip from Nagpur to Goa in April with kids, by train
+
+8. 2 days college industrial visit from Pune to Mumbai on 2025-01-20, low budget
+
+FAMILY TRIP
+
+"5 days family trip from Nagpur to Goa in April by car with kids, budget around 20,000."
+
+"3 days family vacation from Mumbai to Lonavala in January, prefer train, need kid-friendly places."
+
+"7 days family holiday from Delhi to Shimla and Manali in May, mid-budget, safe places only."
+
+FRIENDS TRIP
+
+"4 days friends trip from Pune to Goa in February, nightlife, beaches, travel by bike."
+
+"3 days adventure trip with friends from Bangalore to Coorg, trekking preferred, low budget."
+
+"6 days trip with friends from Hyderabad to Ooty and Coonoor by car, want scenic viewpoints."
+
+COLLEGE GROUP TRIP
+
+"5 days college group tour from Nagpur to Jaipur, want historical sightseeing, travel by train."
+
+"4 days college tour from Pune to Mumbai, Bollywood attractions, marine drive, budget trip."
+
+"7 days educational college trip from Chennai to Bengaluru, Mysore, and Coorg."
+
+SCHOOL TRIP
+
+"2 days school trip from Mumbai to Imagica theme park, safe rides and activities."
+
+"3 days school educational tour from Delhi to Agra and Mathura, history learning."
+
+"5 days school nature camp from Bangalore to Bandipur forest."
+
+HONEYMOON / COUPLES TRIP
+
+"6 days honeymoon trip from Mumbai to Maldives in December, luxury budget, need romantic places."
+
+"4 days honeymoon trip from Delhi to Manali, prefer snow activities and private hotel stay."
+
+"7 days romantic trip from Chennai to Bali, beaches and resorts."
+
+BUSINESS TRIP
+
+"3 days business trip from Mumbai to Bengaluru, need meetings, WiFi hotels, flights preferred."
+
+"2 days corporate trip from Delhi to Hyderabad, require conference hall and fast transport."
+
+"1 day business trip from Pune to Ahmedabad, meetings and same-day return."
+
+SOLO TRIP
+
+"7 days solo budget trip from Kolkata to Sikkim in April, peaceful environment, buses preferred."
+
+"3 days solo female trip from Mumbai to Jaipur, safety priority, heritage sites."
+
+"5 days solo bike trip from Bangalore to Hampi, historical sightseeing."
+
+ADVENTURE / TREKKING TRIP
+
+"4 days trekking adventure from Pune to Kasol, low budget, want camping."
+
+"6 days adventure trip from Delhi to Rishikesh, rafting, bungee jumping."
+
+"3 days jungle adventure from Chennai to Mudumalai forest reserve."
+
+LUXURY TRIP
+
+"5 days luxury trip from Mumbai to Dubai, premium hotels, shopping, private transport."
+
+"7 days luxury cruise trip from Kochi to Maldives, high budget."
+
+"4 days luxury trip from Delhi to Udaipur, palace stay, private cab."
+
+RELIGIOUS TRIP
+
+"3 days religious trip from Nagpur to Shirdi with parents, calm and simple schedule."
+
+"5 days pilgrimage from Delhi to Varanasi and Ayodhya."
+
+"2 days spiritual trip from Bangalore to Tirupati by bus."
+
+BUDGET TRIP
+
+"3 days low-cost trip from Pune to Goa, stay in hostels, travel by bus."
+
+"5 days cheap trip from Mumbai to Mahabaleshwar, under 10,000 budget."
+
+"2 days budget road trip from Delhi to Jaipur by shared cab."
+
+ROAD TRIP (CAR / BIKE)
+
+"2 days bike trip from Bangalore to Mysore, scenic route."
+
+"5 days car road trip from Hyderabad to Goa with friends."
+
+"7 days road trip from Chennai to Kanyakumari via Rameswaram."
+
+TRAIN TRIP
+
+"4 days train journey from Mumbai to Goa, need timetable and scenic points."
+
+"6 days train tour from Delhi to Amritsar, Chandigarh, and Shimla."
+
+"3 days train trip from Pune to Nashik wineries."
+
+FLIGHT TRIP
+
+"2 days flight trip from Mumbai to Delhi for business meetings."
+
+"5 days flight vacation from Chennai to Singapore, budget moderate."
+
+"7 days flight holiday from Delhi to Thailand, adventure and beaches."
+
+FOOD LOVERS TRIP
+
+"3 days food tour from Mumbai to Indore, street food tasting."
+
+"5 days food exploration from Delhi to Lucknow and Agra, kebabs and sweets."
+
+"4 days coastal food trip from Chennai to Pondicherry."
+
+CULTURE & HERITAGE TRIP
+
+"5 days heritage tour from Delhi to Jaipur, Agra, forts and palaces."
+
+"3 days cultural trip from Chennai to Tanjore temples."
+
+"6 days culture trip from Kolkata to Odisha heritage spots."
+
+SPECIAL CASES
+
+"Trip with wheelchair user from Mumbai to Goa, need accessibility-friendly places."
+
+"Senior citizen trip from Pune to Shirdi, very light schedule and rest time."
+
+
+FULL TESTING LIST — ALL TRIP TYPES (COPY & USE)
+1. Family Trips
+
+“5 days family trip from Nagpur to Goa starting on 2025-05-10 by train, budget low.”
+
+“4 days family beach holiday from Mumbai to Diu from 2025-04-01, travelling by private car, mid-range budget.”
+
+“7 days family hill-station trip from Pune to Manali on 2025-06-12, by flight + taxi, budget standard.”
+
+2. Friends Trip
+
+“3 days friends trip from Mumbai to Lonavala on 2025-03-20 by car, low budget, need adventure activities.”
+
+“5 days group trip with friends from Delhi to Rishikesh starting 2025-04-18 by bus, budget low, river rafting preference.”
+
+“6 days Goa party trip with friends from Hyderabad from 2025-05-02, by flight, budget mid.”
+
+3. College / Students Trip
+
+“2 days college trip from Pune to Lavasa starting 2025-02-22 by bus, student budget, fun activities.”
+
+“4 days study tour from Chennai to Bangalore on 2025-03-15, train travel, low budget, educational itinerary needed.”
+
+“3 days school trip from Indore to Ujjain on 2025-07-05 by private bus, teachers and students, very low budget.”
+
+4. Business Trip
+
+“2 days business trip from Mumbai to Delhi on 2025-04-10, flight travel, premium budget, need fast transport.”
+
+“3 days client meeting trip from Bengaluru to Hyderabad starting 2025-03-28, train, standard budget.”
+
+“1 day urgent business visit from Ahmedabad to Surat on 2025-05-06, taxi, quick itinerary.”
+
+5. Honeymoon Trip
+
+“6 days honeymoon trip from Delhi to Shimla starting 2025-12-20, by Volvo bus, luxury budget.”
+
+“5 days honeymoon from Bangalore to Maldives from 2025-09-04, by flight, premium budget.”
+
+“7 days romantic honeymoon from Mumbai to Munnar starting 2025-11-01, private car, mid-range budget.”
+
+6. Solo Travel
+
+“4 days solo spiritual trip from Pune to Varanasi on 2025-06-05, train travel, low budget.”
+
+“5 days solo backpacking trip from Kolkata to Sikkim starting 2025-10-12, shared taxi + bus, budget low.”
+
+“3 days solo hiking trip from Delhi to Mussoorie on 2025-08-20, motorcycle, adventurous.”
+
+7. Religious / Pilgrimage
+
+“3 days pilgrimage from Nagpur to Shirdi on 2025-04-25, by car, family, simple budget.”
+
+“5 days Kedarnath yatra from Delhi starting 2025-05-10 by bus, spiritual purpose, mid budget.”
+
+“4 days Tirupati Balaji darshan trip from Chennai on 2025-06-18, train, low budget.”
+
+8. Adventure Trips
+
+“6 days trekking adventure from Dehradun to Kedarnath on 2025-05-14, travel by shared jeep, budget mid.”
+
+“3 days desert safari trip from Jaipur to Jaisalmer starting 2025-09-09, car travel, adventure purpose.”
+
+“5 days Andaman scuba adventure from Kolkata from 2025-07-11, by flight, premium budget.”
+
+9. Luxury Trips
+
+“7 days luxury vacation from Mumbai to Dubai starting 2025-12-01, by flight, need luxury hotels and activities.”
+
+“10 days Europe luxury travel from Delhi starting 2025-08-15, by flight, premium class, high-end experiences.”
+
+“5 days luxury spa retreat from Bangalore to Kerala on 2025-10-19, flight, premium.”
+
+10. Budget Trips
+
+“3 days budget trip from Pune to Goa on 2025-03-08, sleeper bus, low-cost activities only.”
+
+“4 days cheap weekend getaway from Hyderabad to Vizag on 2025-06-12, train, strict low budget.”
+
+“2 days minimal budget biking trip from Jaipur to Pushkar starting 2025-02-20.”
+
+11. Cultural Trips
+
+“6 days cultural heritage trip from Chennai to Thanjavur starting 2025-04-16, car travel, cultural experience.”
+
+“5 days cultural temple tour from Bangalore to Hampi starting 2025-08-22, bus, mid budget.”
+
+“3 days cultural food tour from Delhi to Amritsar starting 2025-09-10, train, food-focused.”
+
+12. Special Vehicle Requests
+
+“4 days trip from Mumbai to Goa on 2025-05-05 by motorcycle, adventure type, low-cost.”
+
+“3 days trip from Pune to Mahabaleshwar on 2025-04-14 using own car, family, mid budget.”
+
+“2 days trip from Hyderabad to Warangal on 2025-07-25 by electric vehicle, eco-friendly.”
+
+13. Specific Budget Levels
+
+“5 days trip from Nagpur to Pachmarhi starting 2025-04-10, car, budget low.”
+
+“5 days trip from Nagpur to Pachmarhi starting 2025-04-10, car, budget standard.”
+
+“5 days trip from Nagpur to Pachmarhi starting 2025-04-10, car, budget premium.”
+
+14. Multi-city Trips
+
+“7 days trip from Mumbai to Jaipur to Udaipur starting 2025-10-05, flight + car, mid budget.”
+
+“10 days spiritual circuit from Chennai → Rameshwaram → Kanyakumari starting 2025-12-14, train, low budget.”
+
+“8 days friends tour: Delhi → Manali → Kasol starting 2025-09-01, bus + trekking, adventure.”
+
+15. Weather-dependent Trips
+
+“5 days monsoon travel from Pune to Lonavala starting 2025-07-01, car, rainy season activities.”
+
+“4 days summer trip from Delhi to Jaipur on 2025-06-15, train, hot weather, low budget.”
+
+“3 days cold weather trip from Shimla to Spiti starting 2025-12-10, jeep, winter travel.”

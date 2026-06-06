@@ -1,0 +1,17 @@
+streamlit==1.39.0
+
+pymysql==1.1.1
+python-dotenv==1.0.1
+pandas==2.2.2
+yagmail==0.15.293
+reportlab==4.0.8
+cryptography==43.0.0
+
+langchain==0.2.14
+langchain-core==0.2.38
+langchain-openai==0.1.17
+anthropic>=0.40.0
+
+openai==1.50.0
+tenacity==8.2.3
+azure-core==1.30.2
